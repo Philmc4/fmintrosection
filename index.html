@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Frontend Mentor | Intro section with dropdown navigation</title>
+  </head>
+  <body>
+    <header>
+      <div class="logo-nav-container">
+        <img src="./images/logo.svg" alt="" class="site-logo" />
+        <nav>
+          <ul class="desktop-menu">
+            <li class="text-6 li-with-menu" id="features-click">
+              <div class="li-top-container">
+                features
+                <ion-icon
+                  name="chevron-down-outline"
+                  class="arrow-down"
+                  id="features-icon"
+                ></ion-icon>
+              </div>
+              <div class="li-menu hidden" id="features-menu">
+                <div class="li-link">
+                  <img
+                    src="./images/icon-todo.svg"
+                    alt=""
+                    class="li-icon-list"
+                  />
+                  <p class="text-6">Todo List</p>
+                </div>
+                <div class="li-link">
+                  <img
+                    src="./images/icon-calendar.svg"
+                    alt=""
+                    class="li-icon-list"
+                  />
+                  <p class="text-6">calendar</p>
+                </div>
+                <div class="li-link">
+                  <img
+                    src="./images/icon-reminders.svg"
+                    alt=""
+                    class="li-icon-list"
+                  />
+                  <p class="text-6">reminders</p>
+                </div>
+                <div class="li-link">
+                  <img
+                    src="./images/icon-planning.svg"
+                    alt=""
+                    class="li-icon-list"
+                  />
+                  <p class="text-6">planning</p>
+                </div>
+              </div>
+            </li>
+            <li class="text-6" id="company-click">
+              <div class="li-top-container">
+                company
+                <ion-icon
+                  name="chevron-down-outline"
+                  class="arrow-down"
+                  id="company-icon"
+                ></ion-icon>
+              </div>
+              <div class="li-menu hidden" id="company-menu">
+                <div class="li-link">
+                  <p class="text-6">history</p>
+                </div>
+                <div class="li-link">
+                  <p class="text-6">our team</p>
+                </div>
+                <div class="li-link">
+                  <p class="text-6">blog</p>
+                </div>
+              </div>
+            </li>
+            <li class="text-6">careers</li>
+            <li class="text-6">about</li>
+          </ul>
+        </nav>
+      </div>
+      <div class="login-container">
+        <button class="btn-1">login</button>
+        <button class="btn-2">register</button>
+      </div>
+      <img
+        src="./images/icon-menu.svg"
+        alt=""
+        class="menu-icon"
+        id="menu-open"
+      />
+      <div class="menu-popup hidden" id="popup-container">
+        <div class="header-menu-popup">
+          <div class="menu-close">
+            <img
+              src="./images/icon-close-menu.svg"
+              alt=""
+              class="menu-close"
+              id="menu-close"
+            />
+          </div>
+          <div class="menu-popup-content">
+            <nav class="popup-navigation">
+              <ul class="mobile-menu">
+                <li class="text-6">
+                  <div class="mobile-li-top" id="mobile-features">
+                    features
+                    <ion-icon
+                      name="chevron-down-outline"
+                      class="arrow-down"
+                      id="mobile-features-icon"
+                    ></ion-icon>
+                  </div>
+                  <div
+                    class="li-mobile-content hidden"
+                    id="mobile-features-content"
+                  >
+                    <div class="li-link">
+                      <img
+                        src="./images/icon-todo.svg"
+                        alt=""
+                        class="li-icon-list"
+                      />
+                      <p class="text-6">todo list</p>
+                    </div>
+                    <div class="li-link">
+                      <img
+                        src="./images/icon-calendar.svg"
+                        alt=""
+                        class="li-icon-list"
+                      />
+                      <p class="text-6">calendar</p>
+                    </div>
+                    <div class="li-link">
+                      <img
+                        src="./images/icon-reminders.svg"
+                        alt=""
+                        class="li-icon-list"
+                      />
+                      <p class="text-6">reminders</p>
+                    </div>
+                    <div class="li-link">
+                      <img
+                        src="./images/icon-planning.svg"
+                        alt=""
+                        class="li-icon-list"
+                      />
+                      <p class="text-6">planning</p>
+                    </div>
+                  </div>
+                </li>
+                <li class="text-6">
+                  <div class="mobile-li-top" id="mobile-company">
+                    company
+                    <ion-icon
+                      name="chevron-down-outline"
+                      class="arrow-down"
+                      id="mobile-company-icon"
+                    ></ion-icon>
+                  </div>
+                  <div
+                    class="li-mobile-content hidden"
+                    id="mobile-company-content"
+                  >
+                    <div class="li-link">
+                      <p class="text-6">History</p>
+                    </div>
+                    <div class="li-link">
+                      <p class="text-6">our team</p>
+                    </div>
+                    <div class="li-link">
+                      <p class="text-6">blog</p>
+                    </div>
+                  </div>
+                </li>
+                <li class="text-6">careers</li>
+                <li class="text-6">about</li>
+              </ul>
+            </nav>
+            <div class="popup-buttons">
+              <button class="btn-1">login</button>
+              <button class="btn-2">register</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div class="hero-content">
+        <div class="hero-information">
+          <h1 class="text-1">Make remote work</h1>
+          <p class="text-4-regular">
+            Get your team in sync, no matter your location. Streamline
+            processes, create team rituals, and watch productivity soar.
+          </p>
+          <button class="btn-3">Learn more</button>
+        </div>
+        <div class="carousel">
+          <img src="./images/client-databiz.svg" alt="" class="databiz-logo" />
+          <img
+            src="./images/client-audiophile.svg"
+            alt=""
+            class="audiphile-logo"
+          />
+          <img src="./images/client-meet.svg" alt="" class="meet-logo" />
+          <img src="./images/client-maker.svg" alt="" class="maker-logo" />
+        </div>
+      </div>
+      <img
+        src="./images/image-hero-desktop.png"
+        alt=""
+        class="hero-image-desktop"
+      />
+      <img
+        src="./images/image-hero-mobile.png"
+        alt=""
+        class="hero-image-tablet"
+      />
+    </main>
+    <script src="script.js"></script>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
